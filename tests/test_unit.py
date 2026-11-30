@@ -18,7 +18,7 @@ def test_apartment_fields():
     assert data.key == "apart-test"
     assert data.name == "Test Apartment"
     assert data.location == "Test Location"
-    assert data.area_m2 == 999.0
+    assert data.area_m2 == 50.0
     assert len(data.rooms) == 2
 
 
